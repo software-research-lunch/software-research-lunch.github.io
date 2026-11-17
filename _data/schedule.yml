@@ -83,10 +83,13 @@ y26_fall:
       speaker: "Konstantinos Kallas"
       bio: "Konstantinos Kallas is an assistant professor of CS at the University of California, Los Angeles. He is broadly interested in building systems that enable the development of high-performance applications with robust correctness guarantees, both in theory and in practice. His research spans several domains, from serverless and microservices to the Unix shell and scripting languages in general, has appeared at several venues including SOSP, OSDI, NSDI, EuroSys, ATC, POPL, OOPSLA, and VLDB, and has received several awards (Dennis M. Richie SIGOPS 2024 dissertation award, best paper awards at OSDI 26, USENIX ATC 25, and EuroSys 21, best presentation at HotOS 21, and 2nd place at the 2021 ACM SRC Grand Finals). His research has led to the development of PaSh, the first optimizing compiler for the shell, which is supported by the Linux Foundation."
     - date: "2026-11-19"
-      abstract: ""
-      title: ""
+      abstract: |
+        In this talk, I’ll discuss my recent work on a recurrence compiler and equality saturation. First, I will present VecRec, a unifying abstraction and compiler for representing and optimizing recurrences, where complex vectorizing transformations are described as simple, composable algebraic identities. VecRec-generated kernels outperform handcrafted, specialized implementations in many domains. Second, I will present my recent work on equality saturation and, in particular, the Cracked database system for egglog. Cracked features a parallel implementation of equality saturation and an adaptive query optimizer for generic joins. Cracked outperforms prior equality saturation systems, often by several times.
+
+        Through these projects, I want to share my thoughts on why programming language research is needed more than ever, at a time when agents are already doing most of the coding.
+      title: "Making the Right Thing Fast"
       speaker: "Yihong Zhang"
-      bio: ""
+      bio: "Yihong Zhang is a fifth-year Ph.D. student at the University of Washington, advised by Zachary Tatlock and Dan Suciu. He works at the intersection of programming languages and database systems."
     - date: "2026-12-03"
       abstract: ""
       title: ""
@@ -95,7 +98,7 @@ y26_fall:
     - date: "2026-12-10"
       abstract: ""
       title: ""
-      speaker: "Hanna Lachnitt"
+      speaker: "Joey Velez-Ginorio"
       bio: ""
 
 y26_spring:
